@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-11-29 14:31 | [CPD 2.2.1 Hotfix (h10)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261129-selected-source-run) |
 | 2026-11-29 00:52 | [CPD 2.2.1 Hotfix (h9)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261129-update-notice-viewer) |
 | 2026-11-27 17:17 | [CPD 2.2.1 Hotfix (h8)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261127-direct-profile-add) |
 | 2026-11-26 21:30 | [CPD 2.2.1 Hotfix (h7)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261126-startup-read-ahead-and-activity) |
