@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-11-30 19:41 | [CPD 2.2.1 Hotfix (h14)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261130-likes-refresh-cost) |
 | 2026-11-30 07:11 | [CPD 2.2.1 Hotfix (h13)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261130-likes-gallery-io) |
 | 2026-11-29 22:39 | [CPD 2.2.1 Hotfix (h12)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261129-viewer-trace-storage) |
 | 2026-11-29 19:33 | [CPD 2.2.1 Hotfix (h11)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261129-availability-notices-geometry) |
