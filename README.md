@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-12-01 20:00 | [CPD 2.2.2 Hotfix (h2)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-live-window-previews) |
 | 2026-12-01 19:35 | [CPD 2.2.2 Hotfix (h1)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-window-switcher-release) |
 | 2026-12-01 19:18 | [CPD 2.2.2](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2) |
 | 2026-12-01 06:47 | [CPD 2.2.1 Hotfix (h18)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.1-20261201-source-index-write-scope) |
