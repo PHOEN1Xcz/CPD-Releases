@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-12-02 21:33 | [CPD 2.2.2 Hotfix (h8)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-startup-recovery-fast-move) |
 | 2026-12-02 07:34 | [CPD 2.2.2 Hotfix (h7)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-split-source-item-patches) |
 | 2026-12-02 07:12 | [CPD 2.2.2 Hotfix (h6)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-source-metadata-trace-log-view) |
 | 2026-12-01 23:15 | [CPD 2.2.2 Hotfix (h5)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-batched-source-cache) |
@@ -80,6 +81,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-12-02 21:36 | [CPD Remote 1.3.0 Hotfix (r107)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.0-r107) |
 | 2026-11-29 00:58 | [CPD Remote 1.3.0 Hotfix (r106)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.0-r106) |
 | 2026-11-24 08:25 | [CPD Remote 1.3.0 Hotfix (r105)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.0-r105) |
 | 2026-11-23 23:16 | [CPD Remote 1.3.0](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.0-r104) |
