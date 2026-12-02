@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-12-02 07:12 | [CPD 2.2.2 Hotfix (h6)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-source-metadata-trace-log-view) |
 | 2026-12-01 23:15 | [CPD 2.2.2 Hotfix (h5)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-batched-source-cache) |
 | 2026-12-01 22:45 | [CPD 2.2.2 Hotfix (h4)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-core-write-attribution) |
 | 2026-12-01 22:21 | [CPD 2.2.2 Hotfix (h3)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261201-bounded-source-inserts) |
