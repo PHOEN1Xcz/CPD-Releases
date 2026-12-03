@@ -18,6 +18,7 @@ CPD hotfix numbers (`h1`, `h2`, ...) restart for each application version and in
 
 | Published | Release |
 | --- | --- |
+| 2026-12-03 06:59 | [CPD 2.3.0](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.3.0) |
 | 2026-12-02 22:49 | [CPD 2.2.2 Hotfix (h10)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-gallery-seen-checkpoints) |
 | 2026-12-02 22:09 | [CPD 2.2.2 Hotfix (h9)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-fast-move-alt-subindex-trace) |
 | 2026-12-02 21:33 | [CPD 2.2.2 Hotfix (h8)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.2.2-20261202-startup-recovery-fast-move) |
