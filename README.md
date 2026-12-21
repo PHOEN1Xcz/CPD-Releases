@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-21 09:10 | [CPD 2.4.1 Hotfix (r1)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261221-linked-shortcuts-r1) |
 | 2026-12-21 08:44 | [CPD 2.4.1](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1) |
 | 2026-12-21 00:58 | [CPD 2.4.0 Hotfix (r3)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.0-20261221-remote-recovery-r3) |
 | 2026-12-20 09:23 | [CPD 2.4.0 Hotfix (r2)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.0-20261220-direct-fingerprint-r2) |
