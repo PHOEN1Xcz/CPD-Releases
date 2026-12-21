@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-21 00:58 | [CPD 2.4.0 Hotfix (r3)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.0-20261221-remote-recovery-r3) |
 | 2026-12-20 09:23 | [CPD 2.4.0 Hotfix (r2)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.0-20261220-direct-fingerprint-r2) |
 | 2026-12-20 01:38 | [CPD 2.4.0](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.0) |
 | 2026-12-20 01:07 | [CPD 2.3.3 Hotfix (r16)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.3.3-20261220-portable-node-identity-r16) |
@@ -127,6 +128,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-21 01:01 | [CPD Remote 1.3.2 Hotfix (r127)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r127) |
 | 2026-12-15 21:50 | [CPD Remote 1.3.2 Hotfix (r126)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r126) |
 | 2026-12-14 00:14 | [CPD Remote 1.3.2](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r125) |
 | 2026-12-13 18:09 | [CPD Remote 1.3.1 Hotfix (r124)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.1-r124) |
