@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-22 17:18 | [CPD 2.4.1 Hotfix (r5)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261222-full-refresh-batches-r5) |
 | 2026-12-22 15:01 | [CPD 2.4.1 Hotfix (r4)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261222-my-likes-write-retry-r4) |
 | 2026-12-22 14:34 | [CPD 2.4.1 Hotfix (r3)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261222-full-source-refresh-r3) |
 | 2026-12-22 06:51 | [CPD 2.4.1 Hotfix (r2)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261222-my-likes-api-r2) |
