@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-23 19:30 | [CPD 2.4.1 Hotfix (r8)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-creations-api-private-r8) |
 | 2026-12-23 19:07 | [CPD 2.4.1 Hotfix (r7)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-browser-studio-r7) |
 | 2026-12-23 17:05 | [CPD 2.4.1 Hotfix (r6)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-seen-order-availability-r6) |
 | 2026-12-22 17:18 | [CPD 2.4.1 Hotfix (r5)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261222-full-refresh-batches-r5) |
