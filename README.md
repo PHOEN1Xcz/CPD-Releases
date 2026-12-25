@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-25 18:34 | [CPD 2.4.1 Hotfix (r11)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-originals-r11) |
 | 2026-12-23 20:41 | [CPD 2.4.1 Hotfix (r10)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-profile-pages-500-r10) |
 | 2026-12-23 20:16 | [CPD 2.4.1 Hotfix (r9)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-adaptive-api-pages-r9) |
 | 2026-12-23 19:30 | [CPD 2.4.1 Hotfix (r8)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-creations-api-private-r8) |
