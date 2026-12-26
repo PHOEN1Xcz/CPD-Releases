@@ -146,6 +146,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-26 17:17 | [CPD Remote 1.3.2 Hotfix (r128)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r128) |
 | 2026-12-21 01:01 | [CPD Remote 1.3.2 Hotfix (r127)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r127) |
 | 2026-12-15 21:50 | [CPD Remote 1.3.2 Hotfix (r126)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r126) |
 | 2026-12-14 00:14 | [CPD Remote 1.3.2](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/remote-v1.3.2-r125) |
