@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-26 11:45 | [CPD 2.4.1 Hotfix (r16)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261226-download-pipeline-r16) |
 | 2026-12-25 20:26 | [CPD 2.4.1 Hotfix (r15)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-original-trace-r15) |
 | 2026-12-25 19:58 | [CPD 2.4.1 Hotfix (r14)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-zoom-frames-r14) |
 | 2026-12-25 19:50 | [CPD 2.4.1 Hotfix (r13)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-zoom-anchor-r13) |
