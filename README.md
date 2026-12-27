@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-27 01:06 | [CPD 2.4.1 Hotfix (r18)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261227-interactive-remote-like-r18) |
 | 2026-12-26 17:15 | [CPD 2.4.1 Hotfix (r17)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261226-my-likes-copy-proof-r17) |
 | 2026-12-26 11:45 | [CPD 2.4.1 Hotfix (r16)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261226-download-pipeline-r16) |
 | 2026-12-25 20:26 | [CPD 2.4.1 Hotfix (r15)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-original-trace-r15) |
