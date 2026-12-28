@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-28 23:33 | [CPD 2.4.1 Hotfix (r21)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261228-my-likes-account-retry-r21) |
 | 2026-12-28 23:00 | [CPD 2.4.1 Hotfix (r20)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261228-scan-rate-limit-resume-r20) |
 | 2026-12-27 08:25 | [CPD 2.4.1 Hotfix (r19)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261227-remote-like-warmup-r19) |
 | 2026-12-27 01:06 | [CPD 2.4.1 Hotfix (r18)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261227-interactive-remote-like-r18) |
