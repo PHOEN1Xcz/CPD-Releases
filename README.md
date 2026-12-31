@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2026-12-31 12:35 | [CPD 2.4.1 Hotfix (r24)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261231-personal-scan-priority-r24) |
 | 2026-12-31 11:40 | [CPD 2.4.1 Hotfix (r23)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261231-personal-account-preflight-r23) |
 | 2026-12-29 22:56 | [CPD 2.4.1 Hotfix (r22)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261229-dialog-focus-run-pacing-r22) |
 | 2026-12-28 23:33 | [CPD 2.4.1 Hotfix (r21)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261228-my-likes-account-retry-r21) |
