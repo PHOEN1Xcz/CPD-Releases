@@ -18,6 +18,7 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 
 | Published | Release |
 | --- | --- |
+| 2027-01-01 14:44 | [CPD 2.4.1 Hotfix (r28)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-close-placement-r28) |
 | 2027-01-01 14:25 | [CPD 2.4.1 Hotfix (r27)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-keyboard-monitor-r27) |
 | 2027-01-01 13:18 | [CPD 2.4.1 Hotfix (r25)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-window-monitors-r25) |
 | 2026-12-31 12:35 | [CPD 2.4.1 Hotfix (r24)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261231-personal-scan-priority-r24) |
