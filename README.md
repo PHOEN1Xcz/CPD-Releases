@@ -19,7 +19,6 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 | Published | Release |
 | --- | --- |
 | 2027-01-01 14:25 | [CPD 2.4.1 Hotfix (r27)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-keyboard-monitor-r27) |
-| 2027-01-01 14:17 | [CPD 2.4.1 Hotfix (r26)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-window-position-r26) |
 | 2027-01-01 13:18 | [CPD 2.4.1 Hotfix (r25)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20270101-window-monitors-r25) |
 | 2026-12-31 12:35 | [CPD 2.4.1 Hotfix (r24)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261231-personal-scan-priority-r24) |
 | 2026-12-31 11:40 | [CPD 2.4.1 Hotfix (r23)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261231-personal-account-preflight-r23) |
@@ -31,9 +30,6 @@ Older CPD hotfix publication labels (`h1`, `h2`, ...) restart for each applicati
 | 2026-12-26 17:15 | [CPD 2.4.1 Hotfix (r17)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261226-my-likes-copy-proof-r17) |
 | 2026-12-26 11:45 | [CPD 2.4.1 Hotfix (r16)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261226-download-pipeline-r16) |
 | 2026-12-25 20:26 | [CPD 2.4.1 Hotfix (r15)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-original-trace-r15) |
-| 2026-12-25 19:58 | [CPD 2.4.1 Hotfix (r14)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-zoom-frames-r14) |
-| 2026-12-25 19:50 | [CPD 2.4.1 Hotfix (r13)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-zoom-anchor-r13) |
-| 2026-12-25 18:53 | [CPD 2.4.1 Hotfix (r12)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-native-zoom-r12) |
 | 2026-12-25 18:34 | [CPD 2.4.1 Hotfix (r11)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261225-viewer-originals-r11) |
 | 2026-12-23 20:41 | [CPD 2.4.1 Hotfix (r10)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-profile-pages-500-r10) |
 | 2026-12-23 20:16 | [CPD 2.4.1 Hotfix (r9)](https://github.com/PHOEN1Xcz/CPD-Releases/releases/tag/cpd-v2.4.1-20261223-adaptive-api-pages-r9) |
